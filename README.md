@@ -15,4 +15,5 @@ pay gap turned out to be nearly 4x larger than the raw numbers suggested.
 Used a communication-first framework to recommend where a business should
 invest, based on profit and growth trends across regions and categories.
 
-## [Volta Sales: Excel → Python → MySQL → Power BI](volta-sales-excel-python-mysql-powerbi/): cleaning, database design and a dashboard on a synthetic dataset
+## [Volta Sales: Excel → Python → MySQL → Power BI](volta-sales-excel-python-mysql-powerbi/): 
+cleaning, database design and a dashboard on a synthetic dataset
