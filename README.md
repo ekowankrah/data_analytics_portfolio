@@ -18,4 +18,5 @@ invest, based on profit and growth trends across regions and categories.
 
 ## [Volta Sales: Excel → Python → MySQL → Power BI](volta-sales-excel-python-mysql-powerbi/) 
 **Tools:** Excel, Python, MySQL, Power BI
+
 Cleaning, database design and a dashboard on a synthetic dataset
